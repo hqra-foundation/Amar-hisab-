@@ -2059,12 +2059,12 @@ function init(){
 function lockOn(){try{return localStorage.getItem('am-lock2')==='1'}catch(e){return false}}
 function startFirebaseAuth(){
   var cfg={
-    apiKey:'',
-    authDomain:'',
-    projectId:'',
-    storageBucket:'',
-    messagingSenderId:'',
-    appId:''
+    apiKey:'AIzaSyA5-T0CYSpXg-dKXKQ6MjEN2Bh25x1kq40',
+    authDomain:'amar-hisab-9697b.firebaseapp.com',
+    projectId:'amar-hisab-9697b',
+    storageBucket:'amar-hisab-9697b.firebasestorage.app',
+    messagingSenderId:'87116743740',
+    appId:'1:87116743740:web:62c918808791e512a6ef39'
   };
   if(!cfg.apiKey){$('#auth-error').textContent='Firebase সেটআপ বাকি আছে। নিজের Firebase কনফিগ বসাতে হবে।';return}
   if(!window.firebase){$('#auth-error').textContent='Firebase লাইব্রেরি লোড হয়নি। ইন্টারনেট সংযোগ পরীক্ষা করুন।';return}
